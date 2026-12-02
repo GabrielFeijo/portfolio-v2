@@ -46,7 +46,7 @@ describe('formatCompanyPeriod', () => {
   });
 
   it('combines earliest start and latest end across consecutive roles', () => {
-    expect(formatCompanyPeriod(['10/2026 — Atual', '12/2025 — 10/2026'])).toBe('12/2025 — Atual');
+    expect(formatCompanyPeriod(['08/2026 — Atual', '12/2025 — 08/2026'])).toBe('12/2025 — Atual');
   });
 
   it('falls back to latest period when expected separator is absent', () => {

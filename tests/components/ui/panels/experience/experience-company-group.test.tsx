@@ -30,8 +30,8 @@ vi.mock('react-i18next', () => ({
   useTranslation: () => ({
     t: (key: string, options?: any) => {
       if (options?.returnObjects) return ['Delivery'];
-      if (key === 'experience_items.cit_ai.period') return '10/2026 — Present';
-      if (key === 'experience_items.cit.period') return '12/2025 — 10/2026';
+      if (key === 'experience_items.cit_ai.period') return '08/2026 — Present';
+      if (key === 'experience_items.cit.period') return '12/2025 — 08/2026';
       return key;
     },
   }),

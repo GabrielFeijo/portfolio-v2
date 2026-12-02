@@ -204,7 +204,7 @@
   "experience_items": {
     "cit_ai": {
       "role": "AI Engineer",
-      "period": "10/2026 — Present",
+      "period": "08/2026 — Present",
       "description": "I design and build software solutions using AI as the main development lever, bringing agents into the delivery lifecycle through Agentic SDLC while staying accountable for application quality in production.",
       "achievements": [
         "Development and orchestration of agents, skills, subagents, and tooling reused across the team",
@@ -215,7 +215,7 @@
     },
     "cit": {
       "role": "Software Engineer",
-      "period": "12/2025 — 10/2026",
+      "period": "12/2025 — 08/2026",
       "description": "Acting in a squad responsible for solutions for one of the largest telecommunications companies in Brazil, working with microfrontends, BFF, and focus on user experience.",
       "achievements": [
         "Development of BFFs with NestJS and TypeScript",
