@@ -312,29 +312,33 @@
     }
   },
   "certificates_items": {
-    "ads_degree": {
-      "name": "Diploma in Systems Analysis and Development",
-      "description": "Graduation with a broad base in software development, systems architecture, and project management."
-    },
-    "advanced_backend_development": {
-      "name": "Advanced Back-end Development",
-      "description": "Course focused on server-side practices and building robust and scalable applications."
-    },
-    "decola_tech_2nd_edition": {
-      "name": "Decola Tech 2nd Edition",
-      "description": "Bootcamp with a focus on software development and market practices."
+    "nvidia_ai_infrastructure": {
+      "name": "AI Infrastructure and Operations Fundamentals",
+      "description": "GPU-accelerated computing architecture, training and inference clusters, AI workload orchestration, and production model operations."
     },
     "generative_leadership": {
       "name": "Generative Leadership: Inspiring Adaptability in an AI World",
-      "description": "Leadership and adaptability for teams adopting generative AI."
+      "description": "Integrated Ross School of Business program on technical leadership, strategic decision-making, and organizational adaptability in an AI-driven world."
     },
-    "agentic_ai_fundamentals": {
-      "name": "Agentic AI Fundamentals: Architectures, Frameworks, and Applications",
-      "description": "Fundamentals of agentic AI architectures, frameworks, and applications."
+    "cit_agentic_software_development": {
+      "name": "Agentic Software Development: SDD & BMAD",
+      "description": "Agentic Software Development Lifecycle (Agentic SDLC) combining Spec-Driven Development and the BMAD methodology for multi-agent orchestration."
     },
-    "it_cybersecurity": {
-      "name": "Cybersecurity for IT Professionals",
-      "description": "Security fundamentals applied to the day-to-day of technology teams."
+    "anthropic_mcp_advanced": {
+      "name": "Model Context Protocol: Advanced Topics",
+      "description": "Advanced MCP server and client architecture, resource catalogs, structured error handling, production transport security, and distributed backend integration."
+    },
+    "anthropic_claude_code": {
+      "name": "Claude Code in Action",
+      "description": "Agentic engineering workflows across the SDLC using repository context configuration, custom Agent Skills, subagents, deterministic hooks, MCP, and CI/CD."
+    },
+    "anthropic_claude_api": {
+      "name": "Claude with the Anthropic API",
+      "description": "Building production applications with Foundation Models via API, tool use, structured JSON Schema outputs, RAG, context engineering, and automated evals."
+    },
+    "ads_degree": {
+      "name": "Diploma in Systems Analysis and Development",
+      "description": "Higher education degree from Faculdade Senac (Embarque Digital / Porto Digital) with a strong foundation in software engineering and systems architecture."
     }
   },
   "contact": {

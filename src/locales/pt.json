@@ -312,29 +312,33 @@
     }
   },
   "certificates_items": {
-    "ads_degree": {
-      "name": "Diploma em Análise e Desenvolvimento de Sistemas",
-      "description": "Graduação com base ampla em desenvolvimento de software, arquitetura de sistemas e gestão de projetos."
-    },
-    "advanced_backend_development": {
-      "name": "Aperfeiçoamento em Desenvolvimento Back-end",
-      "description": "Curso voltado para práticas server-side e construção de aplicações robustas e escaláveis."
-    },
-    "decola_tech_2nd_edition": {
-      "name": "Decola Tech 2a Edicao",
-      "description": "Bootcamp com foco em desenvolvimento de software e práticas do mercado."
+    "nvidia_ai_infrastructure": {
+      "name": "AI Infrastructure and Operations Fundamentals",
+      "description": "Arquitetura de computação acelerada por GPUs, clusters de treinamento e inferência, orquestração de workloads de IA e operações de modelos em produção."
     },
     "generative_leadership": {
       "name": "Generative Leadership: Inspiring Adaptability in an AI World",
-      "description": "Liderança e adaptabilidade em equipes que adotam IA generativa."
+      "description": "Programa integrado da Ross School of Business sobre liderança técnica, tomada de decisão estratégica e adaptabilidade organizacional na era da IA generativa."
     },
-    "agentic_ai_fundamentals": {
-      "name": "Agentic AI Fundamentals: Architectures, Frameworks, and Applications",
-      "description": "Fundamentos de arquiteturas, frameworks e aplicações de IA agêntica."
+    "cit_agentic_software_development": {
+      "name": "Agentic Software Development: SDD & BMAD",
+      "description": "Engenharia de software orientada por agentes (Agentic SDLC) combinando Spec-Driven Development e o método BMAD para especificação e orquestração multiagente."
     },
-    "it_cybersecurity": {
-      "name": "Cibersegurança para Profissionais de TI",
-      "description": "Fundamentos de segurança aplicados ao dia a dia de times de tecnologia."
+    "anthropic_mcp_advanced": {
+      "name": "Model Context Protocol: Advanced Topics",
+      "description": "Arquitetura avançada de servidores e clientes MCP, catálogos de recursos, tratamento estruturado de erros, segurança de transporte e integração com sistemas distribuídos."
+    },
+    "anthropic_claude_code": {
+      "name": "Claude Code in Action",
+      "description": "Fluxos agênticos no ciclo de desenvolvimento com configuração de contexto, Agent Skills, subagentes, hooks determinísticos, servidores MCP e automação em CI/CD."
+    },
+    "anthropic_claude_api": {
+      "name": "Claude with the Anthropic API",
+      "description": "Construção de aplicações de produção com Foundation Models via API, tool use, saídas estruturadas com JSON Schema, RAG, engenharia de contexto e evals."
+    },
+    "ads_degree": {
+      "name": "Diploma em Análise e Desenvolvimento de Sistemas",
+      "description": "Graduação concluída pela Faculdade Senac (Embarque Digital / Porto Digital) com sólida base em engenharia de software e arquitetura de sistemas."
     }
   },
   "contact": {
